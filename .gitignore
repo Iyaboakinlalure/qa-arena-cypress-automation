@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Cypress environment variables
+cypress.env.json
+.env
+
+# Cypress generated files
+cypress/screenshots/
+cypress/videos/

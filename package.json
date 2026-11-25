@@ -1,0 +1,28 @@
+
+{
+  "name": "qa-arena-cypress-automation",
+  "version": "1.0.0",
+  "description": "Cypress automation project covering authentication, funds transfer and beneficiary management functionalities.",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run --reporter spec"
+  },
+  "keywords": [
+    "QA",
+    "Cypress",
+    "JavaScript",
+    "Test Automation",
+    "Functional Testing"
+  ],
+  "author": "Iyabo Akinlalure",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^16.1.1"
+  },
+  "allowScripts": {
+    "cypress@16.1.1": true
+  }
+}
