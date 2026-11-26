@@ -5,7 +5,7 @@ const Login = () => {
       cy.get('[data-cy="login-email-input"]').type(email);
       cy.get('[data-cy="login-password-input"]').type(password, { log: false });
       cy.get('[data-cy="login-submit-button"]').click();
-      cy.url().should("include", "/dashboard");
+      cy.get('[data-cy="dashboard-page"]').should("be.visible");
     });
   });
 };
